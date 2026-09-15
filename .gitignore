@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+config/hypr/monitor-modes/layout.lua
+config/hypr/monitor-modes/state.json
+*.lock

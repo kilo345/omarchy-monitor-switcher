@@ -1,0 +1,12 @@
+--- a/Dock.qml
++++ b/Dock.qml
+@@ -69,6 +69,9 @@
+ 
+   PanelWindow {
+     id: panel
++    // Rebind when the old default output disappears during a mode switch.
++    screen: Quickshell.screens.find(s => s.name === "eDP-1") || Quickshell.screens[0] || null
++    visible: Quickshell.screens.length > 0
+     anchors { top: true; bottom: true; left: true; right: true }
+     color: "transparent"
+     WlrLayershell.namespace: "p-dock"

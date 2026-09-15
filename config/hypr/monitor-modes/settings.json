@@ -1,0 +1,45 @@
+{
+  "order": [
+    "main",
+    "extended",
+    "second"
+  ],
+  "main": "eDP-1",
+  "second": "DP-1",
+  "accent": "#CC6A18",
+  "displays": {
+    "eDP-1": {
+      "mode": "preferred",
+      "scale": 1.6,
+      "transform": 0,
+      "position": "0x0",
+      "availableModes": [
+        "2560x1600@180.00Hz",
+        "2560x1600@60.00Hz",
+        "1920x1200@180.00Hz",
+        "1920x1080@180.00Hz",
+        "1600x1200@180.00Hz",
+        "1680x1050@180.00Hz",
+        "1280x1024@180.00Hz",
+        "1440x900@180.00Hz",
+        "1280x800@180.00Hz",
+        "1280x720@180.00Hz",
+        "1024x768@180.00Hz",
+        "800x600@180.00Hz",
+        "640x480@180.00Hz"
+      ]
+    },
+    "DP-1": {
+      "mode": "preferred",
+      "scale": 1.6,
+      "transform": 0,
+      "position": "1600x0",
+      "availableModes": [
+        "1920x1080@60.00Hz",
+        "1920x1080@59.94Hz"
+      ]
+    }
+  },
+  "touchscreen": "elan9008:00-04f3:43c7",
+  "touchscreen_enabled": true
+}

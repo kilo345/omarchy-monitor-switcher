@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "p.monitormodes",
+  "name": "Display Modes",
+  "version": "1.1.0",
+  "author": "p",
+  "description": "Three display modes with an orange select-and-apply overlay",
+  "kinds": [
+    "overlay"
+  ],
+  "keepLoaded": true,
+  "entryPoints": {
+    "overlay": "MonitorSelector.qml"
+  }
+}

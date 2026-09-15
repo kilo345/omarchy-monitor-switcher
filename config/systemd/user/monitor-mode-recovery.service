@@ -1,0 +1,13 @@
+[Unit]
+Description=Restore laptop display when external monitor disconnects
+PartOf=graphical-session.target
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 %h/.config/omarchy/plugins/p.monitormodes/watch.py
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=graphical-session.target
