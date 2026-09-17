@@ -1,0 +1,101 @@
+{
+  "bar": {
+    "centerAnchor": "omarchy.clock",
+    "layout": {
+      "center": [
+        {
+          "id": "omarchy.indicators"
+        },
+        {
+          "format": "ddd MMM d h:mm AP",
+          "formatAlt": "ddd MMM d h:mm AP",
+          "id": "omarchy.clock",
+          "verticalFormat": "HH\n—\nmm"
+        },
+        {
+          "id": "omarchy.keyboard-layout"
+        },
+        {
+          "id": "omarchy.weather"
+        },
+        {
+          "id": "omarchy.system-update"
+        }
+      ],
+      "left": [
+        {
+          "id": "omarchy.menu"
+        },
+        {
+          "id": "omarchy.workspaces"
+        }
+      ],
+      "right": [
+        {
+          "id": "omarchy.agents"
+        },
+        {
+          "hidden": [],
+          "id": "p.tray",
+          "pinned": [
+            "discord_status_icon_1",
+            "easyeffects",
+            "chrome_status_icon_1",
+            "steam"
+          ]
+        },
+        {
+          "id": "omarchy.bluetooth"
+        },
+        {
+          "id": "omarchy.network"
+        },
+        {
+          "id": "omarchy.audio"
+        },
+        {
+          "id": "blackout",
+          "type": "qml"
+        },
+        {
+          "id": "omarchy.monitor"
+        },
+        {
+          "id": "refreshrate",
+          "type": "qml"
+        },
+        {
+          "id": "omarchy.power",
+          "showPercentage": true
+        }
+      ]
+    },
+    "position": "top",
+    "transparent": true
+  },
+  "cloneSourceRestores": [
+    "p.idle"
+  ],
+  "disabledPlugins": [
+    "omarchy.idle"
+  ],
+  "idle": {
+    "lock": 300,
+    "screensaver": 300
+  },
+  "plugins": [
+    {
+      "id": "p.idle"
+    },
+    {
+      "id": "p.winoverlay"
+    },
+    {
+      "id": "p.dock"
+    },
+    {
+      "id": "p.monitormodes"
+    }
+  ],
+  "version": 1
+}
