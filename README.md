@@ -6,7 +6,7 @@ This is a snapshot of my working configuration (Hyprland 0.56.2, Omarchy 4.0.3).
 
 ## Why
 
-Switching displays on Hyprland meant editing config files by hand. Worse, unplugging the external monitor while the laptop screen was off left me with no display at all, and sometimes crashed the whole desktop. I traced the crash to the touchscreen code touching a monitor that no longer existed, worked around it, and added a recovery service so I can never get stuck with a black screen.
+Switching displays on Hyprland meant editing config files by hand. Worse, unplugging the external monitor while the laptop screen was off left me with no display at all, and sometimes crashed the whole desktop. Working with an AI coding assistant, I traced the crash to the touchscreen code touching a monitor that no longer existed, worked around it, and added a recovery service so I can never get stuck with a black screen. I tested each case by actually unplugging the monitor.
 
 ## Controls
 
@@ -58,3 +58,7 @@ Hyprland crashes were traced to the touchscreen path accessing a missing monitor
 ## Credits
 
 `config/hypr/input.lua` and `config/hypr/monitors.lua` are based on [Omarchy](https://github.com/basecamp/omarchy)'s default config (MIT license).
+
+---
+
+Built with help from an AI coding assistant.
