@@ -1,6 +1,12 @@
 # Omarchy monitor switcher
 
-Snapshot of the working user-owned configuration for this machine (Hyprland 0.56.2, Omarchy 4.0.3).
+A keyboard shortcut that switches my laptop between three display setups (laptop only, extended, or external monitor only), plus a background service that puts the laptop screen back on if the external monitor gets unplugged.
+
+This is a snapshot of my working configuration (Hyprland 0.56.2, Omarchy 4.0.3).
+
+## Why
+
+Switching displays on Hyprland meant editing config files by hand. Worse, unplugging the external monitor while the laptop screen was off left me with no display at all, and sometimes crashed the whole desktop. I traced the crash to the touchscreen code touching a monitor that no longer existed, worked around it, and added a recovery service so I can never get stuck with a black screen.
 
 ## Controls
 
@@ -47,4 +53,4 @@ Hyprland crashes were traced to the touchscreen path accessing a missing monitor
 - Simulated failed transition preserved the saved layout and rolled back outputs.
 - Recovery cases: missing external, both outputs disabled, empty monitor list, FALLBACK-only list, stale external entry.
 - Real no-display state recovered automatically in 0.79 seconds before the independent rescue timer fired.
-- User confirmed successful physical disconnect recovery after the FALLBACK fix.
+- Confirmed by unplugging the real monitor after the FALLBACK fix.
