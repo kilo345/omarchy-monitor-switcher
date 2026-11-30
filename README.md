@@ -54,3 +54,7 @@ Hyprland crashes were traced to the touchscreen path accessing a missing monitor
 - Recovery cases: missing external, both outputs disabled, empty monitor list, FALLBACK-only list, stale external entry.
 - Real no-display state recovered automatically in 0.79 seconds before the independent rescue timer fired.
 - Confirmed by unplugging the real monitor after the FALLBACK fix.
+
+## Credits
+
+`config/hypr/input.lua` and `config/hypr/monitors.lua` are based on [Omarchy](https://github.com/basecamp/omarchy)'s default config (MIT license).
